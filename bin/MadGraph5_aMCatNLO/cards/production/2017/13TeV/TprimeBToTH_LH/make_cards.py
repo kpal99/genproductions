@@ -5,13 +5,15 @@ import sys
 def main():
     # make list of parameters
     mass_list = [700, 1000, 1500, 2000]
-    decay_percent = [5, 10, 20 ,30]
+    decay_percent = [1, 5, 10, 20 ,30]
 
     refFolder = 'TprimeBToTH_LH_M1000_decay30pct'
 
     folder_type = [ '_int',
                     '_sch',
-                    '_tch' ]
+                    '_tch',
+                    '_incl',
+                   ]
     file_type = [ '_customizecards.dat',
                     '_extramodels.dat',
                     '_proc_card.dat',
